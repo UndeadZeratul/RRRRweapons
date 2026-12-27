@@ -264,6 +264,7 @@ class RITmpsM20:HD9mMag15{
 		//$Sprite "CLP3A0"
 
 		hdmagammo.maxperunit 20;
+		hdmagammo.roundtype "HD45ACPAmmo";
 		hdmagammo.magbulk ENC_9MAG30_EMPTY;
 		tag "$TAG_THOMPSON_45ACPBOXMAG";
 		inventory.pickupmessage "$PICKUP_THOMPSON_45ACPBOXMAG";
